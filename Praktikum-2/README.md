@@ -10,9 +10,7 @@ Implementasi algoritma penyelesaian masalah **The Knight's Tour** pada papan cat
 - [Pseudocode](#pseudocode)
 - [Kode Program (C++)](#kode-program-c)
 - [Penjelasan Penggalan Kode Penting](#penjelasan-penggalan-kode-penting)
-- [Cara Menjalankan Program](#cara-menjalankan-program)
 - [Contoh Output](#contoh-output)
-- [Ide Pengembangan Lanjutan](#ide-pengembangan-lanjutan)
 
 ---
 
@@ -236,21 +234,10 @@ route[board[i][j]] = {i, j};
 ```
 Membalik matriks urutan langkah menjadi daftar koordinat terurut dari langkah ke-$0$ hingga ke-$63$ untuk memudahkan visualisasi garis lintasan rute.
 
----
-
-## Cara Menjalankan Program
-
-### Kompilasi
-```bash
-g++ -O2 -std=c++17 main.cpp -o knights_tour
-```
-
-### Eksekusi
-```bash
-./knights_tour
-```
 
 ---
+
+
 
 ## Contoh Output
 
@@ -276,8 +263,3 @@ Rute Perjalanan (langkah: (baris, kolom)):
 ```
 
 ---
-
-## Ide Pengembangan Lanjutan
-
-- **Visualisasi Grafis:** Mengekspor daftar koordinat `printRoute()` ke Python (`matplotlib`) atau HTML5 Canvas untuk menggambar papan catur beserta garis rute lintasan kuda.
-- **Ukuran Papan Dinamis:** Menambahkan input ukuran papan $N \times N$ agar pengguna dapat menguji berbagai dimensi papan.
