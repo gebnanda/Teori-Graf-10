@@ -262,4 +262,6 @@ Rute Perjalanan (langkah: (baris, kolom)):
 (0,0) -> (2,1) -> (4,2) -> (6,3) -> (7,5) -> (6,7) -> ...
 ```
 
+<img width="1482" height="895" alt="image" src="https://github.com/user-attachments/assets/c8ab5a58-d53f-4f46-9bca-d059a290ec37" />
+
 ---
