@@ -1,7 +1,5 @@
 # Teori-Graf-10
 
-Kumpulan tugas praktikum mata kuliah Teori Graf.
-
 ## Daftar Praktikum
 
 | Praktikum | Topik |
